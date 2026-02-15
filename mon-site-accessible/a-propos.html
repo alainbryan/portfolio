@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos — Alain Ferry</title>
+  <meta name="description" content="À propos : présentation, parcours et pourquoi l’accessibilité est importante pour moi.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="site-brand">Alain Ferry</p>
+
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a aria-current="page" href="a-propos.html">À propos</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="container">
+    <h1>À propos</h1>
+
+    <p>
+      Je m’appelle <strong>Alain Ferry</strong>. Je m’intéresse au développement web
+  et je porte une attention particulière à l’accessibilité des interfaces.
+    </p>
+
+    <section aria-labelledby="qui">
+      <h2 id="qui">Qui suis-je ?</h2>
+      <p>
+        Je conçois des sites web simples, clairs et bien structurés.
+    J’accorde de l’importance à la lisibilité, à la navigation
+    et à la compréhension du contenu.
+      </p>
+    </section>
+
+    <section aria-labelledby="parcours">
+  <h2 id="parcours">Mon parcours</h2>
+  <ul>
+    <li>
+      <strong>Formation :</strong> développement web avec une sensibilisation
+      à l’accessibilité numérique
+    </li>
+    <li>
+      <strong>Expérience :</strong> stage et projets personnels
+    </li>
+    <li>
+      <strong>Objectif :</strong> continuer à progresser et créer
+      des interfaces inclusives et utiles
+    </li>
+  </ul>
+</section>
+
+
+    <section aria-labelledby="accessibilite">
+  <h2 id="accessibilite">
+    Pourquoi l’accessibilité est importante pour moi
+  </h2>
+  <p>
+    Je souhaite que mes sites soient utilisables par tout le monde :
+    au clavier, avec un lecteur d’écran et sur mobile.
+    Une bonne accessibilité rend aussi les sites plus clairs,
+    plus robustes et plus agréables à utiliser.
+  </p>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Alain Ferry — Site vitrine accessible</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

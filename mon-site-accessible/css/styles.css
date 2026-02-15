@@ -1,0 +1,315 @@
+/* 1) Base simple et lisible */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.container {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+  padding-block: 1.5rem;
+}
+
+/* 2) Skip link (accessibilité clavier) */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: #000;
+  color: #fff;
+  padding: 0.75rem 1rem;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+/* 3) Header / nav */
+.site-header {
+  border-bottom: 1px solid #ddd;
+}
+.site-brand {
+  margin: 0 0 0.75rem 0;
+  font-weight: 700;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.nav-list a {
+  display: inline-block;
+  padding: 0.4rem 0.6rem;
+  text-decoration: none;
+  border-radius: 0.5rem;
+}
+
+/* Focus visible pour clavier */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+/* 4) Footer */
+.site-footer {
+  border-top: 1px solid #ddd;
+}
+
+/* 5) Desktop : un peu plus d’air */
+@media (min-width: 48rem) {
+  .site-brand {
+    margin-bottom: 0;
+  }
+  .site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+}
+
+.site-header {
+  background-color: #f8f8f8;
+}
+
+.site-header .container {
+  padding-block: 1rem;
+}
+
+a {
+  color: #4b2aad;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+main {
+  max-width: 65ch;
+}
+
+.nav-list a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 3px solid currentColor;
+}
+
+/* --- Cartes pour la page Compétences --- */
+.card {
+  border: 1px solid #ddd;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  margin-block: 1rem;
+  background: #fff;
+}
+
+/* Un peu d’air entre les sections */
+.card h2 {
+  margin-top: 0;
+}
+
+/* Listes plus propres */
+.card ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.card li {
+  margin-block: 0.5rem;
+}
+
+/* Option : petits détails lisibles */
+.card strong {
+  font-weight: 700;
+}
+
+@media (min-width: 60rem) {
+  .cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  /* La première carte prend toute la largeur */
+  .cards-grid .card:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* --- Formulaire Contact --- */
+.form-card {
+  border: 1px solid #ddd;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  background: #fff;
+  margin-top: 1rem;
+  max-width: 40rem;
+}
+
+.form-field {
+  margin-top: 1rem;
+}
+
+.form-field label {
+  display: inline-block;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+/* Champs plus grands et lisibles */
+input,
+textarea {
+  width: 100%;
+  font: inherit;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #999;
+  border-radius: 0.75rem;
+}
+
+/* Focus clavier visible (encore plus clair) */
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
+
+/* Bouton simple et propre */
+.btn {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 2px solid #000;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #f2f2f2;
+}
+
+/* --- Style moderne (Contact) --- */
+
+/* Fond de page doux (reste lisible) */
+body {
+  background: #f6f7fb;
+}
+
+/* Cartes avec ombre légère */
+.form-card {
+  border: 1px solid #e3e5ee;
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  background: #fff;
+  margin-top: 1rem;
+  max-width: 42rem;
+
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.06),
+    0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Un titre de formulaire plus “présent” */
+.form-card h2 {
+  margin-top: 0;
+}
+
+/* Labels clairs */
+.form-field label {
+  display: inline-block;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+/* Champs modernes et confortables */
+input,
+textarea {
+  width: 100%;
+  font: inherit;
+  padding: 0.85rem 1rem;
+  border: 1px solid #9aa0aa;
+  border-radius: 0.9rem;
+  background: #fff;
+}
+
+/* Petit effet au survol sans gêner au clavier */
+input:hover,
+textarea:hover {
+  border-color: #6b7280;
+}
+
+/* Focus clavier : très visible (accessibilité) */
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 3px;
+}
+
+/* Bouton moderne, mais contrasté */
+.btn {
+  margin-top: 1.2rem;
+  padding: 0.85rem 1rem;
+  border-radius: 0.9rem;
+  border: 2px solid #111;
+  background: #111;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn:hover {
+  filter: brightness(1.05);
+}
+
+/* Petit texte d'aide éventuel */
+.form-hint {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+}
+
+main.container {
+  padding-top: 2.25rem;
+}
+
+.site-brand {
+  font-size: 1.1rem;
+  letter-spacing: 0.2px;
+}
+
+.site-header .container {
+  padding-block: 1rem;
+}
+
+input:invalid,
+textarea:invalid {
+  border-color: #b00020;
+}
+
+input:invalid:focus-visible,
+textarea:invalid:focus-visible {
+  outline-color: #b00020;
+}
+
+.intro {
+  font-size: 1.05rem;
+  margin-bottom: 1.5rem;
+}
+
+
+
+
+
+
+

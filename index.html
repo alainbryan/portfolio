@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio. Alain Ferry</title>
+    <meta
+      name="description"
+      content="Portfolio - Projets web orientés accessibilité : site accessible, mini inventaire, mini ERP/CRM."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+    <header class="site-header">
+      <div class="container">
+        <h1>Portfolio</h1>
+        <p class="subtitle">
+          Projets orientés <strong>accessibilité</strong>, front-end et back-end.
+        </p>
+
+        <ul class="quick-info" aria-label="Informations rapides">
+          <li>React. Vite.</li>
+          <li>Node.js. Express.</li>
+          <li>SQLite.</li>
+          <li>Accessibilité (WCAG. Bonnes pratiques.)</li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="contenu" class="container">
+      <section aria-labelledby="projets-title" class="card">
+        <h2 id="projets-title">Projets</h2>
+        <p class="hint">
+          Cliquez sur un projet pour voir la démo ou le code.
+        </p>
+
+        <div class="grid" role="list">
+          <!-- 1) Mon site accessible -->
+          <article class="project" role="listitem">
+            <h3>Mon site accessible.</h3>
+            <p>
+              Site vitrine en HTML/CSS avec structure sémantique, navigation clavier,
+              focus visible et bonnes pratiques d’accessibilité.
+            </p>
+            <div class="links">
+              <a class="btn" href="../mon-site-accessible/" aria-label="Ouvrir la démo du site accessible">
+                Démo.
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/alainbryan/mon-site-accessible" aria-label="Ouvrir le code sur GitHub : mon site accessible">
+                Code GitHub.
+              </a>
+            </div>
+          </article>
+
+          <!-- 2) Mini inventaire -->
+          <article class="project" role="listitem">
+            <h3>Mini inventaire accessible</h3>
+            <p>
+              Application JavaScript (vanilla) : ajout, filtres, recherche,
+              sauvegarde localStorage, annonces via aria-live.
+            </p>
+            <div class="links">
+              <a class="btn" href="../mini-inventaire/" aria-label="Ouvrir la démo du mini inventaire">
+                Démo.
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/alainbryan/mini-inventaire" aria-label="Ouvrir le code sur GitHub : mini inventaire">
+                Code GitHub.
+              </a>
+            </div>
+          </article>
+
+          <!-- 3) Mini ERP/CRM -->
+          <article class="project" role="listitem">
+            <h3>Mini ERP/CRM.</h3>
+            <p>
+              Application React + API Express + SQLite.
+              Auth simple (JWT), Helmet, rate limiting, endpoints CRUD de base.
+            </p>
+            <div class="links">
+              <a class="btn btn-secondary" href="https://github.com/alainbryan/mini-erp-crm" aria-label="Ouvrir le code sur GitHub : mini ERP/CRM">
+                Code GitHub.
+              </a>
+              <a class="btn btn-secondary" href="#erp-note" aria-label="Voir comment lancer la démo en local">
+                Lancer en local.
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div id="erp-note" class="note" role="note" aria-label="Note pour lancer le mini ERP/CRM en local">
+          <h3>Mini ERP/CRM. Démo locale</h3>
+          <p>
+            Le back-end nécessite Node.js. Pour tester :
+          </p>
+          <ol>
+            <li>Cloner le repo <strong>mini-erp-crm.</strong></li>
+            <li>Lancer le backend : <code>cd backend.</code> → <code>npm install.</code> → <code>npm run dev.</code></li>
+            <li>Lancer le frontend : <code>cd frontend.</code> → <code>npm install.</code> → <code>npm run dev.</code></li>
+          </ol>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>
+          © <span id="year"></span> Alain Ferry. Portfolio.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

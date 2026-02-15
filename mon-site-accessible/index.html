@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alain Ferry — Site accessible</title>
+  <meta name="description" content="Site vitrine personnel accessible : présentation, compétences et contact.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="site-brand">Alain Ferry</p>
+
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a aria-current="page" href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="container">
+    <h1>Mon site accessible</h1>
+
+    <p class="intro">
+      Site vitrine personnel réalisé en HTML et CSS, avec une attention particulière
+      portée à l’accessibilité et au responsive design.
+    </p>
+
+    <p>
+      Je suis <strong>Alain Ferry</strong>. Je crée des sites web simples, propres et accessibles.
+    </p>
+
+    <section aria-labelledby="objectif">
+      <h2 id="objectif">Objectif</h2>
+      <p>
+        Montrer que je sais construire un site responsive, accessible WCAG, RGAA et bien structuré.
+      </p>
+    </section>
+
+    <section aria-labelledby="liens">
+      <h2 id="liens">Aller plus loin</h2>
+      <ul>
+        <li><a href="a-propos.html">Lire “À propos”</a></li>
+        <li><a href="competences.html">Voir mes compétences</a></li>
+        <li><a href="contact.html">Me contacter</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="preuves">
+  <h2 id="preuves">Ce que ce site montre</h2>
+  <ul>
+    <li>HTML sémantique et structuré</li>
+    <li>CSS responsive (mobile d’abord)</li>
+    <li>Accessibilité : clavier, focus visible, labels</li>
+    <li>SEO de base : title, meta description</li>
+  </ul>
+</section>
+
+
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Alain Ferry — Site vitrine accessible</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

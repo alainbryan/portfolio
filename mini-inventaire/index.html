@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini inventaire accessible</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="app" aria-labelledby="title">
+    <header class="header">
+      <h1 id="title">Mini inventaire</h1>
+      <p class="subtitle">Ajouter du matériel, cocher quand c’est OK, supprimer si besoin.</p>
+    </header>
+
+    <!-- Zone d'annonces pour lecteurs d'écran -->
+    <div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <section class="card" aria-labelledby="add-title">
+      <h2 id="add-title" class="h2">Ajouter un élément</h2>
+
+      <form id="form" class="row" autocomplete="off">
+        <label for="item" class="label">Nom de l’élément</label>
+
+        <div class="row3">
+          <input
+            id="item"
+            name="item"
+            type="text"
+            class="input"
+            placeholder="Ex : PC Lenovo, écran 24&quot;, souris…"
+            required
+            minlength="2"
+            aria-describedby="help"
+        />
+
+        <label for="category" class="sr-only">Catégorie</label>
+        <select id="category" name="category" class="select">
+          <option value="PC">PC</option>
+          <option value="Écran">Écran</option>
+          <option value="Câble">Câble</option>
+          <option value="Consommable">Consommable</option>
+       </select>
+
+       <button class="btn" type="submit">Ajouter</button>
+       </div>
+
+
+    <section class="card" aria-labelledby="list-title">
+      <div class="list-head">
+        <h2 id="list-title" class="h2">Liste</h2>
+
+        <div class="filters" role="group" aria-label="Filtres d’affichage">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">Tout</button>
+          <button type="button" class="chip" data-filter="open" aria-pressed="false">À faire</button>
+          <button type="button" class="chip" data-filter="done" aria-pressed="false">Fait</button>
+        </div>
+      </div>
+
+      <p class="count" id="count" aria-live="polite"></p>
+
+      <label for="search" class="label">Rechercher</label>
+      <input
+        id="search"
+        type="search"
+        class="input"
+        placeholder="Tape pour filtrer (ex : dell, écran, câble...)"
+        aria-describedby="searchHelp"
+      />
+      <p id="searchHelp" class="help">
+      La liste est filtrée pendant que vous tapez.
+      </p>
+
+
+      <ul id="list" class="list" aria-label="Éléments de l’inventaire"></ul>
+
+      <div class="actions">
+        <button type="button" class="btn secondary" id="clearDone">
+          Supprimer les éléments “fait”
+        </button>
+        <button type="button" class="btn danger" id="clearAll">
+          Tout supprimer
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compétences — Alain Ferry</title>
+  <meta name="description" content="Compétences en développement web, accessibilité numérique et organisation du travail.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="site-brand">Alain Ferry</p>
+
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a aria-current="page" href="competences.html">Compétences</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="container">
+    <h1>Compétences</h1>
+
+    <p>
+      Voici les principales compétences que je mets en pratique
+      lors de mes projets web.
+    </p>
+
+    <!-- Développement web -->
+  <div class="cards-grid"><section class="card" aria-labelledby="devweb">
+      <h2 id="devweb">Développement web</h2>
+      <ul>
+        <li>
+          <strong>HTML :</strong> structure sémantique (header, main, footer, sections)
+        </li>
+        <li>
+          <strong>CSS :</strong> responsive (mobile d’abord), Flexbox et Grid
+        </li>
+        <li>
+          <strong>Bonnes pratiques :</strong> code lisible, organisé et maintenable
+        </li>
+      </ul>
+    </section>
+
+    <!-- Accessibilité -->
+    <section class="card" aria-labelledby="accessibilite">
+      <h2 id="accessibilite">Accessibilité numérique</h2>
+      <ul>
+        <li>Navigation complète au clavier</li>
+        <li>Focus visible et contrasté</li>
+        <li>Hiérarchie des titres cohérente</li>
+        <li>Formulaires avec labels associés</li>
+        <li>Notions RGAA WCAG</li>
+      </ul>
+    </section>
+
+    <!-- Outils -->
+    <section class="card" aria-labelledby="outils">
+      <h2 id="outils">Outils et organisation</h2>
+      <ul>
+        <li>Git et GitHub : versionnement et historique</li>
+        <li>Markdown : préparation et structuration du contenu</li>
+        <li>Méthode de travail : étapes claires et checklist</li>
+      </ul>
+    </section>
+  </div>
+    
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Alain Ferry — Site vitrine accessible</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
