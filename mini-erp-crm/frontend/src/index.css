@@ -1,0 +1,147 @@
+/* Base */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1f2937;        /* gris foncé */
+  --muted: #6b7280;       /* gris moyen */
+  --border: #d1d5db;      /* gris clair */
+  --primary: #1e5aa8;     /* bleu entreprise */
+  --primary-hover: #174987;
+  --focus: #93c5fd;       /* focus visible */
+  --success-bg: #ecfdf3;
+  --success-border: #16a34a;
+  --error-bg: #fef2f2;
+  --error-border: #dc2626;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+/* Layout */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+.card {
+  background: var(--card);
+  width: 100%;
+  max-width: 760px;
+  border-radius: 12px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* Titles */
+h1 {
+  margin: 0 0 8px 0;
+  font-size: 34px;
+  letter-spacing: -0.3px;
+}
+
+h2 {
+  margin: 24px 0 12px 0;
+  font-size: 22px;
+}
+
+p {
+  margin: 8px 0;
+}
+
+small,
+.muted {
+  color: var(--muted);
+}
+
+/* Forms */
+label {
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+}
+
+input:focus {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-color: var(--primary);
+}
+
+/* Buttons */
+button {
+  appearance: none;
+  border: 1px solid var(--primary);
+  background: var(--primary);
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Secondary button */
+button.secondary {
+  background: transparent;
+  color: var(--primary);
+}
+
+button.secondary:hover {
+  background: rgba(30, 90, 168, 0.08);
+}
+
+/* Lists */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* Skip link (accessibilité) */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+}
+
+.skip-link:focus {
+  left: 16px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 10px;
+  border-radius: 6px;
+  outline: 3px solid var(--focus);
+}
+
+
